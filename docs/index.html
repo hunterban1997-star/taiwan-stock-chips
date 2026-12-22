@@ -8,6 +8,11 @@ main{max-width:1240px;margin:auto;padding:28px 20px 48px}
 .cp-day{display:inline-block;font-size:14px;color:var(--color-fg-muted);margin-bottom:14px}
 .cp-day select{min-height:44px;font:inherit;font-size:16px;margin-left:6px;padding:0 10px;color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:8px}
 @media(max-width:600px){main{padding-inline:16px}}
+.us-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:14px 0 8px}
+.us-box{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:8px;padding:12px 4px 4px;min-width:0}
+.us-box h3{margin:0 12px;font-size:16px;font-weight:600}
+.us-q{min-height:110px}
+.cp a{color:inherit}
 </style></head><body><main>
 <style>
 .cp{display:grid;gap:36px;--up:var(--color-bad);--dn:var(--color-ok);font-variant-numeric:tabular-nums}
@@ -68,6 +73,17 @@ main{max-width:1240px;margin:auto;padding:28px 20px 48px}
   <div class="cp-fig"><span>外資買賣超（億元）</span><strong data-draw="foreign" data-source="market" data-field="foreign" data-row="0">—</strong></div>
   <div class="cp-fig"><span>投信買賣超（億元）</span><strong data-draw="trust" data-source="market" data-field="trust" data-row="0">—</strong></div>
   <div class="cp-fig"><span>自營商買賣超（億元）</span><strong data-draw="dealer" data-source="market" data-field="dealer" data-row="0">—</strong></div>
+</section>
+<section id="us">
+  <h2 class="cp-h2">美股指數現況</h2>
+  <p class="cp-note">打開網頁當下的報價，不隨上方日期變動。這裡是差價合約（CFD）報價，走勢貼近小道瓊、小那斯達克、小羅素、小 S&amp;P 期貨，但點位會有落差。<b>此區是美股配色：綠漲紅跌。</b></p>
+  <div class="us-grid">
+    <div class="us-box"><h3>道瓊</h3><div class="us-q" data-s="FOREXCOM:DJI"></div></div>
+    <div class="us-box"><h3>那斯達克 100</h3><div class="us-q" data-s="FOREXCOM:NSXUSD"></div></div>
+    <div class="us-box"><h3>羅素 2000</h3><div class="us-q" data-s="FOREXCOM:US2000"></div></div>
+    <div class="us-box"><h3>S&amp;P 500</h3><div class="us-q" data-s="FOREXCOM:SPXUSD"></div></div>
+  </div>
+  <p class="cp-note">報價由 <a href="https://tw.tradingview.com/" target="_blank" rel="noopener">TradingView</a> 提供。</p>
 </section>
 <section id="ranks">
   <div class="cp-bar">
@@ -172,4 +188,14 @@ const load=async d=>{
 };
 sel.addEventListener('change',()=>load(sel.value));
 json('data/dates.json').then(ds=>{sel.replaceChildren(...ds.map(d=>new Option(d.replaceAll('-','/'),d)));if(ds[0])load(ds[0])}).catch(()=>{state='error';Object.keys(draws).forEach(n=>dash.draw(n))});
-}</script></body></html>
+}</script><script>
+// TradingView 報價元件；載入失敗時不影響其他區塊
+document.querySelectorAll('.us-q').forEach(b=>{
+  const w=document.createElement('div'),i=document.createElement('div'),s=document.createElement('script');
+  w.className='tradingview-widget-container';i.className='tradingview-widget-container__widget';
+  s.src='https://s3.tradingview.com/external-embedding/embed-widget-single-quote.js';s.async=true;
+  s.textContent=JSON.stringify({symbol:b.dataset.s,width:'100%',isTransparent:true,colorTheme:matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light',locale:'zh_TW'});
+  w.append(i,s);b.append(w);
+});
+</script>
+</body></html>

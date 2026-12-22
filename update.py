@@ -20,7 +20,7 @@ def get(url, **params):
         time.sleep(wait)                    # 放慢速度，避免被來源網站擋下
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=150) as r:
                 return json.loads(r.read().decode("utf-8-sig"))
         except Exception as e:
             err = e

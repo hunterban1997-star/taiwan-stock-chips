@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台股盤後籌碼日報</title>
+<style>
+:root{color-scheme:light dark;--color-fg:light-dark(#171717,#ededed);--color-bg:light-dark(#fff,#141414);--color-panel:light-dark(#fff,#1c1c1c);--color-fg-muted:light-dark(#5f5f5f,#a6a6a6);--color-border-line:light-dark(#dcdcdc,#363636);--color-bad:light-dark(#c5302c,#ff7a73);--color-ok:light-dark(#1b7f4b,#55c98a);--cds-chart-grid:light-dark(#eee,#2a2a2a);--cds-chart-muted:light-dark(#b8b8b8,#666);--cds-radius:8px}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.5 system-ui,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}
+main{max-width:1240px;margin:auto;padding:28px 20px 48px}
+.cp-day{display:inline-block;font-size:14px;color:var(--color-fg-muted);margin-bottom:14px}
+.cp-day select{min-height:44px;font:inherit;font-size:16px;margin-left:6px;padding:0 10px;color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:8px}
+@media(max-width:600px){main{padding-inline:16px}}
+</style></head><body><main>
+<style>
+.cp{display:grid;gap:36px;--up:var(--color-bad);--dn:var(--color-ok);font-variant-numeric:tabular-nums}
+.cp *{box-sizing:border-box;min-width:0}
+.cp-h1{font-size:clamp(28px,4.4vw,44px);line-height:1.15;margin:0 0 10px;font-weight:600;text-wrap:balance}
+.cp-lead{margin:0;color:var(--color-fg-muted);max-width:44em;line-height:1.7}
+.cp-lead b{color:var(--color-fg)}
+.cp-figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px 28px;border-block:1px solid var(--color-border-line);padding-block:20px}
+.cp-fig span{display:block;font-size:14px;color:var(--color-fg-muted)}
+.cp-fig strong{display:block;font-size:clamp(22px,2.6vw,30px);line-height:1.3;font-weight:600;white-space:nowrap}
+.cp-fig em{font-style:normal;font-size:14px}
+.cp-up{color:var(--up)}.cp-dn{color:var(--dn)}
+.cp-h2{font-size:22px;margin:0 0 4px;font-weight:600}
+.cp-note{margin:0;font-size:14px;color:var(--color-fg-muted);line-height:1.6}
+.cp-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:16px}
+.cp-tools{display:flex;flex-wrap:wrap;gap:10px}
+.cp-seg{display:flex;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
+.cp-seg button{min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--color-fg-muted);font:inherit;cursor:pointer}
+.cp-seg button[aria-pressed=true]{background:var(--color-fg);color:var(--color-bg)}
+.cp-seg button:focus-visible,.cp-find:focus-visible{outline:2px solid var(--color-fg);outline-offset:-3px}
+.cp-find{min-height:44px;width:190px;font:inherit;font-size:16px;padding:0 12px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel);color:var(--color-fg)}
+.cp-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:28px}
+.cp-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:18px 16px 8px}
+.cp-h3{margin:0 0 10px;font-size:18px;font-weight:600}
+.cp-wrap{overflow-x:auto;min-height:200px}
+.cp-t{width:100%;border-collapse:collapse;font-size:15px}
+.cp-t th{font-size:13px;font-weight:500;color:var(--color-fg-muted);text-align:right;padding:6px;white-space:nowrap;border-bottom:1px solid var(--color-border-line)}
+.cp-t td{padding:8px 6px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--color-border-line)}
+.cp-t tr:last-child td{border-bottom:0}
+.cp-t th:nth-child(-n+3),.cp-t td:nth-child(-n+3){text-align:left}
+.cp-t td:first-child{color:var(--color-fg-muted)}
+.cp-t td:nth-child(2){font-weight:500}
+.cp-t td:last-child{font-weight:600;background:linear-gradient(to left,color-mix(in srgb,currentColor 16%,transparent) var(--w,0%),transparent 0)}
+.cp-t .cp-empty{text-align:left!important;color:var(--color-fg-muted);font-weight:400!important;background:none!important}
+.cp-fut{font-size:12px;margin-left:5px;padding:1px 5px;border:1px solid var(--color-border-line);border-radius:4px;color:var(--color-fg-muted);font-weight:400}
+.cp-row{display:grid;grid-template-columns:98px 1fr 1fr;align-items:center;gap:8px;padding:5px 0;font-size:15px}
+.cp-row>b{font-weight:500;overflow-wrap:anywhere}
+.cp-cell{display:grid;grid-template-columns:1fr 4em;align-items:center;gap:8px}
+.cp-track{height:14px;background:var(--cds-chart-grid)}
+.cp-track i{display:block;height:100%;background:currentColor}
+.cp-cell span{text-align:right}
+.cp-head{color:var(--color-fg-muted);font-size:13px;border-bottom:1px solid var(--color-border-line)}
+.cp-br{padding:12px 0;border-bottom:1px solid var(--color-border-line)}
+.cp-br p{display:flex;flex-wrap:wrap;gap:2px 16px;margin:0 0 6px;font-size:15px}
+.cp-br p b{min-width:3em}
+.cp-stack{display:flex;height:12px;gap:2px}
+@media(max-width:600px){.cp-card{padding-inline:8px}.cp-t{font-size:13px}.cp-t th,.cp-t td{padding-inline:4px}.cp-t th:nth-child(3),.cp-t td:nth-child(3),.cp-fut{display:none}.cp-t .cp-empty{display:table-cell}}
+</style>
+<div class="cp">
+<header id="top">
+  <label class="cp-day">日期 <select id="day"></select></label>
+  <h1 class="cp-h1" data-draw="headline" data-source="counts">—</h1>
+  <p class="cp-lead"><b data-draw="date" data-source="market" data-field="date" data-row="0">—</b> 盤後。外資與投信買賣超前 20 大個股中，同時上榜的有 <b data-draw="nboth" data-source="counts" data-field="both" data-row="0">—</b> 檔，其中 <b data-draw="nopp" data-source="counts" data-field="opposite" data-row="0">—</b> 檔一買一賣。</p>
+</header>
+<section class="cp-figs" id="figures" data-embeddable>
+  <div class="cp-fig"><span>加權指數</span><strong data-draw="index" data-source="market" data-field="index" data-row="0">—</strong><em data-draw="chg" data-source="market" data-field="change_pct" data-row="0">—</em></div>
+  <div class="cp-fig"><span>上市成交金額（億元）</span><strong data-draw="turnover" data-source="market" data-field="turnover" data-row="0">—</strong></div>
+  <div class="cp-fig"><span>外資買賣超（億元）</span><strong data-draw="foreign" data-source="market" data-field="foreign" data-row="0">—</strong></div>
+  <div class="cp-fig"><span>投信買賣超（億元）</span><strong data-draw="trust" data-source="market" data-field="trust" data-row="0">—</strong></div>
+  <div class="cp-fig"><span>自營商買賣超（億元）</span><strong data-draw="dealer" data-source="market" data-field="dealer" data-row="0">—</strong></div>
+</section>
+<section id="ranks">
+  <div class="cp-bar">
+    <div><h2 class="cp-h2">外資、投信買賣超金額排行</h2>
+    <p class="cp-note">上市加上櫃個股，各取前 20 名，不含 ETF。金額是淨買賣超股數乘收盤價的估算，不是實際成交金額。</p></div>
+    <div class="cp-tools">
+      <div class="cp-seg" role="group" aria-label="買超或賣超"><button type="button" class="cp-side" data-side="買超" aria-pressed="true">買超</button><button type="button" class="cp-side" data-side="賣超" aria-pressed="false">賣超</button></div>
+      <input class="cp-find" id="find" type="search" placeholder="找代號或名稱" aria-label="找代號或名稱">
+    </div>
+  </div>
+  <div class="cp-two">
+    <div class="cp-card" id="foreign-rank" data-embeddable><h3 class="cp-h3">外資</h3><div class="cp-wrap">
+      <table class="cp-t" data-source="ranks" data-row-key="key"><thead><tr><th data-field="code">代號</th><th data-field="name">名稱</th><th data-field="market">市場</th><th data-field="change_pct">漲跌幅</th><th data-field="lots">張數</th><th data-field="amount">金額（億）</th></tr></thead><tbody data-draw="tf"></tbody></table></div></div>
+    <div class="cp-card" id="trust-rank" data-embeddable><h3 class="cp-h3">投信</h3><div class="cp-wrap">
+      <table class="cp-t" data-source="ranks" data-row-key="key"><thead><tr><th data-field="code">代號</th><th data-field="name">名稱</th><th data-field="market">市場</th><th data-field="change_pct">漲跌幅</th><th data-field="lots">張數</th><th data-field="amount">金額（億）</th></tr></thead><tbody data-draw="tt"></tbody></table></div></div>
+  </div>
+</section>
+<section id="opposite" data-embeddable>
+  <h2 class="cp-h2">對作金額最大的 12 檔</h2>
+  <p class="cp-note">外資與投信都進前 20 名、但方向相反的個股，依兩者金額合計排序。單位為億元。</p>
+  <div data-draw="opp" data-source="pairs" style="min-height:380px;margin-top:12px"></div>
+</section>
+<section id="breadth" data-embeddable>
+  <h2 class="cp-h2">漲跌家數</h2>
+  <p class="cp-note">只計股票，不含 ETF 與權證。</p>
+  <div data-draw="breadth" data-source="breadth" style="min-height:180px"></div>
+</section>
+<p class="cp-note">紅色為上漲或買超，綠色為下跌或賣超。「期」表示有股票期貨。資料來源：臺灣證券交易所、證券櫃檯買賣中心、臺灣期貨交易所。更新時間 <span id="upd">—</span>。內容只整理公開資料，不構成投資建議。</p>
+</div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script>
+let day=null,state='loading';const calcs={},draws={};
+const dash={
+  calc:(id,o)=>{calcs[id]=o},
+  data:id=>state!=='ok'?{status:state,data:[]}:{status:'ok',data:calcs[id]?calcs[id].fn(...calcs[id].inputs.map(k=>dash.data(k).data)):day[id]},
+  draw:(n,f)=>{if(f)draws[n]=f;document.querySelectorAll(`[data-draw="${n}"]`).forEach(draws[n])}
+};
+</script>
+<script>{
+
+dash.calc('pairs',{inputs:['ranks'],title:'外資與投信同時上榜的個股',description:'把兩邊前 20 大買超、賣超依代號對齊',fn:(ranks)=>{
+  const trust=new Map(ranks.filter(r=>r.who==='投信').map(r=>[r.code,Number(r.amount)]));
+  return ranks.filter(r=>r.who==='外資'&&trust.has(r.code)).map(r=>({code:r.code,name:r.name,foreign:Number(r.amount),trust:trust.get(r.code)}))
+    .sort((a,b)=>Math.abs(b.foreign)+Math.abs(b.trust)-Math.abs(a.foreign)-Math.abs(a.trust));
+}});
+dash.calc('counts',{inputs:['pairs'],title:'同時上榜與方向相反的檔數',fn:(pairs)=>[{both:pairs.length,opposite:pairs.filter(p=>p.foreign*p.trust<0).length}]});
+const f1=d3.format('+,.1f'),f0=d3.format('+,d'),n0=d3.format(',d'),neg=s=>s.replace('\u2212','-');
+const tone=v=>v>0?'cp-up':v<0?'cp-dn':'';
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const one=(name,src,field,fmt,color)=>dash.draw(name,e=>{const g=dash.data(src);if(g.status!=='ok'||!g.data[0]){e.textContent='—';return}
+  const raw=g.data[0][field];e.textContent=fmt(raw);if(color){e.classList.remove('cp-up','cp-dn');const t=tone(Number(raw));if(t)e.classList.add(t)}});
+one('date','market','date',v=>v.replace(/-/g,'/'));
+one('nboth','counts','both',String);one('nopp','counts','opposite',String);
+dash.draw('headline',e=>{const g=dash.data('counts'),c=g.status==='ok'&&g.data[0];e.textContent=!c?'—':!c.both?'外資和投信的前 20 名沒有重疊':c.opposite/c.both>.6?'外資和投信，買賣方向大多相反':c.opposite/c.both<.4?'外資和投信，買賣方向大多一致':'外資和投信，買賣方向分歧'});
+one('index','market','index',v=>d3.format(',.2f')(+v));
+one('chg','market','change_pct',v=>neg(d3.format('+.2f')(+v))+'%',true);
+one('turnover','market','turnover',v=>n0(+v));
+for(const k of ['foreign','trust','dealer'])one(k,'market',k,v=>neg(f1(+v)),true);
+let side='買超',q='';
+const msg=(g)=>g.status==='error'?'資料讀取失敗':'—';
+const table=(name,who)=>dash.draw(name,b=>{
+  const g=dash.data('ranks');
+  const line=t=>{const r=el('tr'),d=el('td','cp-empty',t);d.colSpan=6;r.append(d);b.replaceChildren(r)};
+  if(g.status!=='ok')return line(msg(g));
+  const all=g.data.filter(r=>r.who===who&&r.side===side),max=d3.max(all,r=>Math.abs(+r.amount));
+  const rows=all.filter(r=>!q||r.code.includes(q)||r.name.toLowerCase().includes(q));
+  if(!rows.length)return line('這份前 20 名裡沒有符合的個股');
+  b.replaceChildren(...rows.map(r=>{
+    const tr=el('tr');tr.dataset.key=r.key;
+    const nm=el('td','',r.name);if(String(r.futures)==='1')nm.append(el('span','cp-fut','期'));
+    const am=el('td',tone(+r.amount),neg(f1(+r.amount)));am.style.setProperty('--w',Math.abs(+r.amount)/max*100+'%');
+    tr.append(el('td','',r.code),nm,el('td','',r.market),(r.change_pct==null||r.change_pct===''?el('td','','—'):el('td',tone(+r.change_pct),neg(d3.format(+r.change_pct?'+.2f':'.2f')(+r.change_pct))+'%')),el('td',tone(+r.lots),neg(f0(+r.lots))),am);
+    return tr}));
+});
+table('tf','外資');table('tt','投信');
+const redraw=()=>{dash.draw('tf');dash.draw('tt')};
+const btns=[...document.querySelectorAll('.cp-side')];
+btns.forEach(b=>b.addEventListener('click',()=>{side=b.dataset.side;btns.forEach(x=>x.setAttribute('aria-pressed',x===b));redraw()}));
+document.querySelectorAll('.cp-find').forEach(i=>i.addEventListener('input',()=>{q=i.value.trim().toLowerCase();redraw()}));
+dash.draw('opp',e=>{
+  const g=dash.data('pairs');if(g.status!=='ok'){e.textContent=msg(g);return}
+  const rows=g.data.filter(p=>p.foreign*p.trust<0).slice(0,12),max=d3.max(rows,p=>Math.max(Math.abs(p.foreign),Math.abs(p.trust)))||1;
+  const cell=v=>{const c=el('div','cp-cell '+tone(v)),t=el('div','cp-track'),i=el('i');i.style.width=Math.abs(v)/max*100+'%';t.append(i);c.append(t,el('span','',neg(f1(v))));return c};
+  const h=el('div','cp-row cp-head');h.append(el('b','','個股'),el('div','','外資'),el('div','','投信'));
+  e.replaceChildren(h,...rows.map(p=>{const r=el('div','cp-row');r.append(el('b','',p.name),cell(p.foreign),cell(p.trust));return r}));
+});
+dash.draw('breadth',e=>{
+  const g=dash.data('breadth');if(g.status!=='ok'){e.textContent=msg(g);return}
+  e.replaceChildren(...g.data.map(r=>{
+    const d=el('div','cp-br'),p=el('p'),s=el('div','cp-stack');
+    p.append(el('b','',r.market),el('span','cp-up','上漲 '+n0(+r.up)),el('span','','持平 '+n0(+r.flat)),el('span','cp-dn','下跌 '+n0(+r.down)));
+    if(r.limit_up)p.append(el('span','cp-up','漲停 '+r.limit_up),el('span','cp-dn','跌停 '+r.limit_down));
+    for(const [k,c] of [['up','var(--up)'],['flat','var(--cds-chart-muted)'],['down','var(--dn)']]){const i=el('div');i.style.flex=r[k]+' 0 0';i.style.background=c;s.append(i)}
+    d.append(p,s);return d}));
+});
+
+const sel=document.getElementById('day'),json=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
+const load=async d=>{
+  try{const j=await json(`data/${d}.json`);if(sel.value!==d)return;day=j;state='ok';document.getElementById('upd').textContent=j.updated}catch{state='error'}
+  Object.keys(draws).forEach(n=>dash.draw(n));
+};
+sel.addEventListener('change',()=>load(sel.value));
+json('data/dates.json').then(ds=>{sel.replaceChildren(...ds.map(d=>new Option(d.replaceAll('-','/'),d)));if(ds[0])load(ds[0])}).catch(()=>{state='error';Object.keys(draws).forEach(n=>dash.draw(n))});
+}</script></body></html>

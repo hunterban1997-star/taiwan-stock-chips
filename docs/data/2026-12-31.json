@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 04:41",
+ "updated": "2027-01-01 12:00",
  "market": [
   {
    "date": "2026-12-31",
@@ -38,7 +38,7 @@
    "code": "2603",
    "name": "長榮",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.56,
    "lots": 10901,
    "amount": 29.5
@@ -49,7 +49,7 @@
    "code": "2379",
    "name": "瑞昱",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 4.58,
    "lots": 1875,
    "amount": 18.0
@@ -60,7 +60,7 @@
    "code": "2886",
    "name": "兆豐金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.0,
    "lots": 37931,
    "amount": 16.4
@@ -71,7 +71,7 @@
    "code": "2887",
    "name": "台新新光金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -2.7,
    "lots": 53389,
    "amount": 16.4
@@ -82,7 +82,7 @@
    "code": "3293",
    "name": "鈊象",
    "market": "櫃",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.49,
    "lots": 1773,
    "amount": 14.3
@@ -93,7 +93,7 @@
    "code": "2890",
    "name": "永豐金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.46,
    "lots": 40758,
    "amount": 13.3
@@ -104,7 +104,7 @@
    "code": "2892",
    "name": "第一金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.15,
    "lots": 40370,
    "amount": 13.1
@@ -115,7 +115,7 @@
    "code": "2368",
    "name": "金像電",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.48,
    "lots": 1844,
    "amount": 11.4
@@ -126,7 +126,7 @@
    "code": "2801",
    "name": "彰銀",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.87,
    "lots": 40818,
    "amount": 9.3
@@ -137,7 +137,7 @@
    "code": "2618",
    "name": "長榮航",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 2.74,
    "lots": 12952,
    "amount": 6.3
@@ -159,7 +159,7 @@
    "code": "2474",
    "name": "可成",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.98,
    "lots": 2752,
    "amount": 5.7
@@ -170,7 +170,7 @@
    "code": "8069",
    "name": "元太",
    "market": "櫃",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 1.7,
    "lots": 3734,
    "amount": 5.6
@@ -181,7 +181,7 @@
    "code": "2345",
    "name": "智邦",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 9.97,
    "lots": 283,
    "amount": 5.3
@@ -192,7 +192,7 @@
    "code": "3044",
    "name": "健鼎",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.1,
    "lots": 971,
    "amount": 4.8
@@ -214,7 +214,7 @@
    "code": "2610",
    "name": "華航",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 4.49,
    "lots": 21604,
    "amount": 4.8
@@ -225,7 +225,7 @@
    "code": "4904",
    "name": "遠傳",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.0,
    "lots": 4619,
    "amount": 4.8
@@ -236,7 +236,7 @@
    "code": "3045",
    "name": "台灣大",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.0,
    "lots": 3622,
    "amount": 4.7
@@ -258,7 +258,7 @@
    "code": "2330",
    "name": "台積電",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -1.15,
    "lots": -3617,
    "amount": -77.8
@@ -269,7 +269,7 @@
    "code": "2881",
    "name": "富邦金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.78,
    "lots": -23741,
    "amount": -30.2
@@ -280,7 +280,7 @@
    "code": "2303",
    "name": "聯電",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -1.19,
    "lots": -26264,
    "amount": -21.8
@@ -291,7 +291,7 @@
    "code": "3037",
    "name": "欣興",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.63,
    "lots": -3342,
    "amount": -21.0
@@ -302,7 +302,7 @@
    "code": "1303",
    "name": "南亞",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -6.44,
    "lots": -11266,
    "amount": -20.4
@@ -313,7 +313,7 @@
    "code": "2885",
    "name": "元大金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -2.02,
    "lots": -29522,
    "amount": -17.2
@@ -324,7 +324,7 @@
    "code": "2308",
    "name": "台達電",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 2.29,
    "lots": -1109,
    "amount": -12.4
@@ -335,7 +335,7 @@
    "code": "2408",
    "name": "南亞科",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -3.88,
    "lots": -4390,
    "amount": -12.0
@@ -346,7 +346,7 @@
    "code": "6139",
    "name": "亞翔",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 6.29,
    "lots": -1811,
    "amount": -11.9
@@ -357,7 +357,7 @@
    "code": "2301",
    "name": "光寶科",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 1.55,
    "lots": -5042,
    "amount": -11.6
@@ -368,7 +368,7 @@
    "code": "2454",
    "name": "聯發科",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.54,
    "lots": -308,
    "amount": -11.5
@@ -379,7 +379,7 @@
    "code": "3008",
    "name": "大立光",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 3.44,
    "lots": -256,
    "amount": -11.1
@@ -390,7 +390,7 @@
    "code": "2882",
    "name": "國泰金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.32,
    "lots": -10633,
    "amount": -10.0
@@ -401,7 +401,7 @@
    "code": "2891",
    "name": "中信金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.69,
    "lots": -17096,
    "amount": -9.9
@@ -412,7 +412,7 @@
    "code": "6505",
    "name": "台塑化",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -3.41,
    "lots": -11538,
    "amount": -9.1
@@ -423,7 +423,7 @@
    "code": "2883",
    "name": "凱基金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -4.95,
    "lots": -30089,
    "amount": -8.4
@@ -434,7 +434,7 @@
    "code": "3036",
    "name": "文曄",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -3.14,
    "lots": -4091,
    "amount": -8.2
@@ -445,7 +445,7 @@
    "code": "3324",
    "name": "雙鴻",
    "market": "櫃",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -4.79,
    "lots": -1046,
    "amount": -8.1
@@ -467,7 +467,7 @@
    "code": "3665",
    "name": "貿聯-KY",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.41,
    "lots": -565,
    "amount": -6.8
@@ -478,7 +478,7 @@
    "code": "8299",
    "name": "群聯",
    "market": "櫃",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 2.22,
    "lots": 3206,
    "amount": 59.2
@@ -489,7 +489,7 @@
    "code": "2881",
    "name": "富邦金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.78,
    "lots": 21414,
    "amount": 27.2
@@ -511,7 +511,7 @@
    "code": "2303",
    "name": "聯電",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -1.19,
    "lots": 25430,
    "amount": 21.1
@@ -522,7 +522,7 @@
    "code": "6139",
    "name": "亞翔",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 6.29,
    "lots": 2894,
    "amount": 19.1
@@ -533,7 +533,7 @@
    "code": "2885",
    "name": "元大金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -2.02,
    "lots": 30478,
    "amount": 17.7
@@ -544,7 +544,7 @@
    "code": "2330",
    "name": "台積電",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -1.15,
    "lots": 570,
    "amount": 12.3
@@ -555,7 +555,7 @@
    "code": "2301",
    "name": "光寶科",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 1.55,
    "lots": 5111,
    "amount": 11.7
@@ -566,7 +566,7 @@
    "code": "6488",
    "name": "環球晶",
    "market": "櫃",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 5.78,
    "lots": 1807,
    "amount": 10.9
@@ -577,7 +577,7 @@
    "code": "3037",
    "name": "欣興",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.63,
    "lots": 1571,
    "amount": 9.8
@@ -610,7 +610,7 @@
    "code": "2345",
    "name": "智邦",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 9.97,
    "lots": 471,
    "amount": 8.8
@@ -621,7 +621,7 @@
    "code": "3008",
    "name": "大立光",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 3.44,
    "lots": 198,
    "amount": 8.6
@@ -632,7 +632,7 @@
    "code": "3529",
    "name": "力旺",
    "market": "櫃",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 1.38,
    "lots": 204,
    "amount": 8.2
@@ -643,7 +643,7 @@
    "code": "2882",
    "name": "國泰金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.32,
    "lots": 8115,
    "amount": 7.7
@@ -654,7 +654,7 @@
    "code": "3036",
    "name": "文曄",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -3.14,
    "lots": 3668,
    "amount": 7.4
@@ -665,7 +665,7 @@
    "code": "3661",
    "name": "世芯-KY",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 1.15,
    "lots": 161,
    "amount": 6.4
@@ -676,7 +676,7 @@
    "code": "3653",
    "name": "健策",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -1.97,
    "lots": 115,
    "amount": 6.3
@@ -698,7 +698,7 @@
    "code": "2603",
    "name": "長榮",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.56,
    "lots": -10743,
    "amount": -29.1
@@ -709,7 +709,7 @@
    "code": "2886",
    "name": "兆豐金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.0,
    "lots": -66549,
    "amount": -28.7
@@ -720,7 +720,7 @@
    "code": "2887",
    "name": "台新新光金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -2.7,
    "lots": -77894,
    "amount": -23.9
@@ -731,7 +731,7 @@
    "code": "2892",
    "name": "第一金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.15,
    "lots": -59075,
    "amount": -19.1
@@ -742,7 +742,7 @@
    "code": "2890",
    "name": "永豐金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.46,
    "lots": -57131,
    "amount": -18.6
@@ -753,7 +753,7 @@
    "code": "2368",
    "name": "金像電",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.48,
    "lots": -2990,
    "amount": -18.5
@@ -764,7 +764,7 @@
    "code": "2801",
    "name": "彰銀",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.87,
    "lots": -68703,
    "amount": -15.7
@@ -775,7 +775,7 @@
    "code": "1303",
    "name": "南亞",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -6.44,
    "lots": -8218,
    "amount": -14.9
@@ -786,7 +786,7 @@
    "code": "3293",
    "name": "鈊象",
    "market": "櫃",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.49,
    "lots": -1819,
    "amount": -14.7
@@ -797,7 +797,7 @@
    "code": "3017",
    "name": "奇鋐",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -2.25,
    "lots": -343,
    "amount": -8.2
@@ -808,7 +808,7 @@
    "code": "2412",
    "name": "中華電",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.29,
    "lots": -3932,
    "amount": -6.9
@@ -819,7 +819,7 @@
    "code": "2379",
    "name": "瑞昱",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 4.58,
    "lots": -660,
    "amount": -6.3
@@ -830,7 +830,7 @@
    "code": "4904",
    "name": "遠傳",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.0,
    "lots": -5577,
    "amount": -5.7
@@ -841,7 +841,7 @@
    "code": "2891",
    "name": "中信金",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -0.69,
    "lots": -9837,
    "amount": -5.7
@@ -852,7 +852,7 @@
    "code": "2474",
    "name": "可成",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 0.98,
    "lots": -2392,
    "amount": -4.9
@@ -863,7 +863,7 @@
    "code": "2347",
    "name": "聯強",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -2.4,
    "lots": -6635,
    "amount": -4.9
@@ -874,7 +874,7 @@
    "code": "3260",
    "name": "威剛",
    "market": "櫃",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -3.15,
    "lots": -1636,
    "amount": -4.8
@@ -896,7 +896,7 @@
    "code": "8069",
    "name": "元太",
    "market": "櫃",
-   "futures": 1,
+   "futures": 0,
    "change_pct": 1.7,
    "lots": -3095,
    "amount": -4.6
@@ -907,7 +907,7 @@
    "code": "2408",
    "name": "南亞科",
    "market": "市",
-   "futures": 1,
+   "futures": 0,
    "change_pct": -3.88,
    "lots": -1607,
    "amount": -4.4
